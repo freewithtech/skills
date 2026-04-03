@@ -45,6 +45,6 @@ npx skills add freewithtech/skills \
 
 ## References
 
-- [skills.sh docs](https://skills.sh/docs)
-- [Codex guide](https://platform.openai.com/docs/guides/code-generation)
+- [Codex skills docs](https://developers.openai.com/codex/skills)
 - [Claude Code skills docs](https://docs.claude.com/en/docs/agents-and-tools/agent-skills)
+- [skills.sh docs](https://skills.sh/docs)
