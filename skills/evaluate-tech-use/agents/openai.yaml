@@ -1,0 +1,4 @@
+interface:
+  display_name: "Evaluate Tech Use"
+  short_description: "Judge if modern tech earns its place"
+  default_prompt: "Use $evaluate-tech-use to decide whether this software belongs in my life as I use it today, and suggest the smallest changes needed to make it fit free with tech values."
