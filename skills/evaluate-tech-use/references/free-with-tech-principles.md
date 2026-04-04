@@ -44,7 +44,7 @@ A tool is misaligned when it:
 
 This is not a purity filter.
 
-- separate personal, work, and public-accountability contexts when needed
+- separate personal and work contexts when needed
 - allow bounded compromise when the real job is valid and the tradeoff stays visible
 - prefer "keep the job, change the form" over maximalist stack replacement
 

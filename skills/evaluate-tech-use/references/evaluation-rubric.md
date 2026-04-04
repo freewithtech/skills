@@ -8,7 +8,6 @@ Before scoring, name the context:
 
 - personal
 - work
-- public accountability
 - mixed
 
 The same tool can earn different verdicts in different contexts.
@@ -116,7 +115,7 @@ Warning:
 - `replace gradually`: the job is valid, but the current implementation creates too much lock-in, surveillance, or dependency
 - `remove`: the tool mainly extracts attention, becomes the primary system, or fails multiple core dimensions
 
-Do not treat work or public-accountability tools as automatic failures if the role is explicit and they stay outside the private source-of-truth system.
+Do not treat work tools as automatic failures if the role is explicit and they stay outside the private source-of-truth system.
 
 ## Journal Companion Addendum
 

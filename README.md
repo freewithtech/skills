@@ -10,7 +10,7 @@ This repository contains installable agent skills aligned with the [free with te
 
 The skills here should stay narrow and operational. They are not meant to become the place where philosophy, reflection, or source-of-truth thinking lives.
 
-When a project has its own intent files, strategy docs, or knowledge base, the skills should refresh from that local context first.
+When a project has its own intent files, strategy docs, or operating principles, the skills should refresh from that local context first.
 
 ## Philosophy Model
 

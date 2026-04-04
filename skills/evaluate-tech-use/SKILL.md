@@ -15,11 +15,11 @@ If the current project has local strategy or operating-principle files, refresh 
 
 Examples:
 
+- a personal note or journal page
 - a project README
 - a strategy note
+- a product principles document
 - a checklist, rubric, or methodology document
-- a repo-level truth or architecture file
-- a local knowledge base or concept page
 
 Treat those files as higher-authority local context for meaning and intent, not as replacements for the rubric.
 
@@ -32,7 +32,7 @@ For the pass/fail dimensions and verdict rules, read `references/evaluation-rubr
 Establish only the facts that change the verdict:
 
 - what tool or service is being evaluated
-- which context is being judged: personal, work, public accountability, or mixed
+- which context is being judged: personal, work, or mixed
 - what real job it currently does for the person
 - where it shows up: phone, watch, laptop, browser, or work stack
 - how often it is used and what triggers use
@@ -89,7 +89,7 @@ Use this shape unless the user asks for something else:
 
 Context:
 
-- type: `personal | work | public accountability | mixed`
+- type: `personal | work | mixed`
 - why it matters: 1-2 sentences on how the context changes the verdict
 
 Verdict:
@@ -114,7 +114,7 @@ If relevant, close with a short `keep the job, change the form` recommendation.
 ## Judgment Rules
 
 - Judge current use, not aspirational use.
-- Separate personal, work, and public-accountability contexts when needed.
+- Separate personal and work contexts when needed.
 - Protect present-moment life and direct relationships, not only privacy and control.
 - Prefer bounded tools over platforms that want to become the center of life.
 - Treat AI tools as especially high risk when they become the first place for reflection, interpretation, or self-understanding.
