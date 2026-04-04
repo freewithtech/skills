@@ -6,15 +6,27 @@
 <br>
 <br>
 
-This repository contains installable agent skills built around the [free with tech](https://fwt.wtf) philosophy.
+This repository contains installable agent skills aligned with the [free with tech](https://fwt.wtf) worldview.
+
+The skills here should stay narrow and operational. They are not meant to become the place where philosophy, reflection, or source-of-truth thinking lives.
+
+When a project has its own intent files, strategy docs, or knowledge base, the skills should refresh from that local context first.
+
+## Philosophy Model
+
+- `free with tech` is the umbrella
+- `Paper First Life` is the `what`: paper first, technology second
+- `Journal Companions` is the `how`: digital tools can help, but should stay secondary
+- the goal is self-authorship, presence, and real life with technology in its proper place
 
 ## Principles
 
 - thinking and reflection should stay outside the platform
 - tools should support a real job, not become the center of life
 - attention should be protected from feeds, streaks, and reactive loops
+- real relationships and present-moment life should not be replaced by ambient digital activity
 - privacy, portability, and exit should stay visible in tool choices
-- the goal is self-authorship, not a larger or more optimized stack
+- the right answer is often bounded compromise, not purity or a larger stack
 
 ## Available Skills
 

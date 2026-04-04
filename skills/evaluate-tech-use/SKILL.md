@@ -18,8 +18,10 @@ Examples:
 - a project README
 - a strategy note
 - a checklist, rubric, or methodology document
+- a repo-level truth or architecture file
+- a local knowledge base or concept page
 
-Treat those files as local context, not as replacements for the rubric.
+Treat those files as higher-authority local context for meaning and intent, not as replacements for the rubric.
 
 For the pass/fail dimensions and verdict rules, read `references/evaluation-rubric.md`.
 
@@ -30,6 +32,7 @@ For the pass/fail dimensions and verdict rules, read `references/evaluation-rubr
 Establish only the facts that change the verdict:
 
 - what tool or service is being evaluated
+- which context is being judged: personal, work, public accountability, or mixed
 - what real job it currently does for the person
 - where it shows up: phone, watch, laptop, browser, or work stack
 - how often it is used and what triggers use
@@ -48,6 +51,7 @@ Give the most weight to these questions:
 - does this tool keep paper primary, or has it become the place where thinking, planning, or reflection now lives
 - can it be used in short, intentional sessions and then closed
 - does it protect attention, or does it train reactivity and compulsive return
+- does it support present-moment life and direct relationships, or does it replace them with ambient digital activity
 - does it preserve privacy, ownership, export, and exit
 - if the tool disappeared, would the person's practice survive
 - is the real benefit strong enough to justify the risk
@@ -83,6 +87,11 @@ Do not recommend a replacement unless it protects the underlying capability bett
 
 Use this shape unless the user asks for something else:
 
+Context:
+
+- type: `personal | work | public accountability | mixed`
+- why it matters: 1-2 sentences on how the context changes the verdict
+
 Verdict:
 
 - status: `keep | keep with boundaries | replace gradually | remove`
@@ -106,8 +115,10 @@ If relevant, close with a short `keep the job, change the form` recommendation.
 
 - Judge current use, not aspirational use.
 - Separate personal, work, and public-accountability contexts when needed.
+- Protect present-moment life and direct relationships, not only privacy and control.
 - Prefer bounded tools over platforms that want to become the center of life.
 - Treat AI tools as especially high risk when they become the first place for reflection, interpretation, or self-understanding.
 - Treat auto-deleting chat, portable notes, local-first or exportable data, and offline constraints as strong positives.
 - Allow explicit exceptions when the person knowingly trades some alignment for a concrete benefit and keeps the boundary visible.
+- Allow business-facing convenience tools when they stay out of the person's private source-of-truth system and the tradeoff is explicit.
 - Avoid generic digital wellness language. Use the repo's actual framing: self-authorship, paper first, reclaim attention, privacy, control, and intentional use.
